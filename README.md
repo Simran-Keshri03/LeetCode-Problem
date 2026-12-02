@@ -98,6 +98,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0977-squares-of-a-sorted-array](https://github.com/Simran-Keshri03/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [0997-find-the-town-judge](https://github.com/Simran-Keshri03/LeetCode/tree/master/0997-find-the-town-judge) |
 | [1046-last-stone-weight](https://github.com/Simran-Keshri03/LeetCode/tree/master/1046-last-stone-weight) |
+| [1202-smallest-string-with-swaps](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1260-shift-2d-grid](https://github.com/Simran-Keshri03/LeetCode/tree/master/1260-shift-2d-grid) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Simran-Keshri03/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Simran-Keshri03/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -305,6 +306,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0645-set-mismatch](https://github.com/Simran-Keshri03/LeetCode/tree/master/0645-set-mismatch) |
 | [0692-top-k-frequent-words](https://github.com/Simran-Keshri03/LeetCode/tree/master/0692-top-k-frequent-words) |
 | [0997-find-the-town-judge](https://github.com/Simran-Keshri03/LeetCode/tree/master/0997-find-the-town-judge) |
+| [1202-smallest-string-with-swaps](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1748-sum-of-unique-elements](https://github.com/Simran-Keshri03/LeetCode/tree/master/1748-sum-of-unique-elements) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Simran-Keshri03/LeetCode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/Simran-Keshri03/LeetCode/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -382,6 +384,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0786-k-th-smallest-prime-fraction](https://github.com/Simran-Keshri03/LeetCode/tree/master/0786-k-th-smallest-prime-fraction) |
 | [0912-sort-an-array](https://github.com/Simran-Keshri03/LeetCode/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/Simran-Keshri03/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
+| [1202-smallest-string-with-swaps](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Simran-Keshri03/LeetCode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Simran-Keshri03/LeetCode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Simran-Keshri03/LeetCode/tree/master/2389-longest-subsequence-with-limited-sum) |
@@ -488,6 +491,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0796-rotate-string](https://github.com/Simran-Keshri03/LeetCode/tree/master/0796-rotate-string) |
 | [0856-score-of-parentheses](https://github.com/Simran-Keshri03/LeetCode/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Simran-Keshri03/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1202-smallest-string-with-swaps](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/1202-smallest-string-with-swaps) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Simran-Keshri03/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Simran-Keshri03/LeetCode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Simran-Keshri03/LeetCode/tree/master/1910-remove-all-occurrences-of-a-substring) |
@@ -617,6 +621,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Simran-Keshri03/LeetCode/tree/master/0128-longest-consecutive-sequence) |
+| [1202-smallest-string-with-swaps](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/1202-smallest-string-with-swaps) |
 ## Enumeration
 |  |
 | ------- |
@@ -640,6 +645,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0257-binary-tree-paths](https://github.com/Simran-Keshri03/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Simran-Keshri03/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/Simran-Keshri03/LeetCode/tree/master/0543-diameter-of-binary-tree) |
+| [1202-smallest-string-with-swaps](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/1202-smallest-string-with-swaps) |
 ## Game Theory
 |  |
 | ------- |
@@ -654,6 +660,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0112-path-sum](https://github.com/Simran-Keshri03/LeetCode/tree/master/0112-path-sum) |
 | [0226-invert-binary-tree](https://github.com/Simran-Keshri03/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Simran-Keshri03/LeetCode/tree/master/0404-sum-of-left-leaves) |
+| [1202-smallest-string-with-swaps](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/1202-smallest-string-with-swaps) |
 ## Radix Sort
 |  |
 | ------- |
