@@ -732,6 +732,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0202-happy-number) |
 ## Quicksort
 |  |
