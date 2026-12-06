@@ -321,6 +321,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Simran-Keshri03/LeetCode/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/Simran-Keshri03/LeetCode/tree/master/0012-integer-to-roman) |
 | [0029-divide-two-integers](https://github.com/Simran-Keshri03/LeetCode/tree/master/0029-divide-two-integers) |
@@ -397,6 +398,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Simran-Keshri03/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/Simran-Keshri03/LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0023-merge-k-sorted-lists](https://github.com/Simran-Keshri03/LeetCode/tree/master/0023-merge-k-sorted-lists) |
@@ -424,6 +426,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/Simran-Keshri03/LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/Simran-Keshri03/LeetCode/tree/master/0024-swap-nodes-in-pairs) |
 | [0206-reverse-linked-list](https://github.com/Simran-Keshri03/LeetCode/tree/master/0206-reverse-linked-list) |
