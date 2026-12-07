@@ -166,6 +166,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0509-fibonacci-number](https://github.com/Simran-Keshri03/LeetCode/tree/master/0509-fibonacci-number) |
 | [0746-min-cost-climbing-stairs](https://github.com/Simran-Keshri03/LeetCode/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/Simran-Keshri03/LeetCode/tree/master/0877-stone-game) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Stack
 |  |
 | ------- |
@@ -201,6 +202,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0455-assign-cookies](https://github.com/Simran-Keshri03/LeetCode/tree/master/0455-assign-cookies) |
 | [0605-can-place-flowers](https://github.com/Simran-Keshri03/LeetCode/tree/master/0605-can-place-flowers) |
 | [0860-lemonade-change](https://github.com/Simran-Keshri03/LeetCode/tree/master/0860-lemonade-change) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Simran-Keshri03/LeetCode/tree/master/2389-longest-subsequence-with-limited-sum) |
 ## Prefix Sum
 |  |
@@ -504,6 +506,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Simran-Keshri03/LeetCode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Simran-Keshri03/LeetCode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/Simran-Keshri03/LeetCode/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Simran-Keshri03/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Simran-Keshri03/LeetCode/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Simran-Keshri03/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
