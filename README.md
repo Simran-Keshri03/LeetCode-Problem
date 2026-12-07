@@ -180,6 +180,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0145-binary-tree-postorder-traversal](https://github.com/Simran-Keshri03/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0155-min-stack) |
+| [0224-basic-calculator](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0224-basic-calculator) |
 | [0232-implement-queue-using-stacks](https://github.com/Simran-Keshri03/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 | [0316-remove-duplicate-letters](https://github.com/Simran-Keshri03/LeetCode/tree/master/0316-remove-duplicate-letters) |
 | [0856-score-of-parentheses](https://github.com/Simran-Keshri03/LeetCode/tree/master/0856-score-of-parentheses) |
@@ -338,6 +339,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0189-rotate-array](https://github.com/Simran-Keshri03/LeetCode/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Simran-Keshri03/LeetCode/tree/master/0204-count-primes) |
+| [0224-basic-calculator](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0224-basic-calculator) |
 | [0258-add-digits](https://github.com/Simran-Keshri03/LeetCode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/Simran-Keshri03/LeetCode/tree/master/0268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/Simran-Keshri03/LeetCode/tree/master/0273-integer-to-english-words) |
@@ -435,6 +437,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0021-merge-two-sorted-lists](https://github.com/Simran-Keshri03/LeetCode/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/Simran-Keshri03/LeetCode/tree/master/0024-swap-nodes-in-pairs) |
 | [0206-reverse-linked-list](https://github.com/Simran-Keshri03/LeetCode/tree/master/0206-reverse-linked-list) |
+| [0224-basic-calculator](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0224-basic-calculator) |
 | [0273-integer-to-english-words](https://github.com/Simran-Keshri03/LeetCode/tree/master/0273-integer-to-english-words) |
 | [0509-fibonacci-number](https://github.com/Simran-Keshri03/LeetCode/tree/master/0509-fibonacci-number) |
 ## Heap (Priority Queue)
@@ -483,6 +486,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0076-minimum-window-substring](https://github.com/Simran-Keshri03/LeetCode/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/Simran-Keshri03/LeetCode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/Simran-Keshri03/LeetCode/tree/master/0151-reverse-words-in-a-string) |
+| [0224-basic-calculator](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/Simran-Keshri03/LeetCode/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Simran-Keshri03/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0273-integer-to-english-words](https://github.com/Simran-Keshri03/LeetCode/tree/master/0273-integer-to-english-words) |
