@@ -162,6 +162,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0072-edit-distance](https://github.com/Simran-Keshri03/LeetCode/tree/master/0072-edit-distance) |
 | [0119-pascals-triangle-ii](https://github.com/Simran-Keshri03/LeetCode/tree/master/0119-pascals-triangle-ii) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Simran-Keshri03/LeetCode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0152-maximum-product-subarray](https://github.com/Simran-Keshri03/LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0338-counting-bits](https://github.com/Simran-Keshri03/LeetCode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/Simran-Keshri03/LeetCode/tree/master/0392-is-subsequence) |
@@ -553,6 +554,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0112-path-sum](https://github.com/Simran-Keshri03/LeetCode/tree/master/0112-path-sum) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Simran-Keshri03/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Simran-Keshri03/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
@@ -589,6 +591,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0112-path-sum](https://github.com/Simran-Keshri03/LeetCode/tree/master/0112-path-sum) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Simran-Keshri03/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Simran-Keshri03/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
@@ -673,6 +676,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0112-path-sum](https://github.com/Simran-Keshri03/LeetCode/tree/master/0112-path-sum) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Simran-Keshri03/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Simran-Keshri03/LeetCode/tree/master/0145-binary-tree-postorder-traversal) |
@@ -729,6 +733,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 ## DP on Trees
 |  |
 | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0543-diameter-of-binary-tree](https://github.com/Simran-Keshri03/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Lifting
 |  |
