@@ -571,6 +571,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0404-sum-of-left-leaves](https://github.com/Simran-Keshri03/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [0450-delete-node-in-a-bst](https://github.com/Simran-Keshri03/LeetCode/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Simran-Keshri03/LeetCode/tree/master/0543-diameter-of-binary-tree) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Simran-Keshri03/LeetCode/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Binary Search Tree
 |  |
@@ -612,6 +613,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0404-sum-of-left-leaves](https://github.com/Simran-Keshri03/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [0450-delete-node-in-a-bst](https://github.com/Simran-Keshri03/LeetCode/tree/master/0450-delete-node-in-a-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Simran-Keshri03/LeetCode/tree/master/0543-diameter-of-binary-tree) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Simran-Keshri03/LeetCode/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Data Stream
 |  |
@@ -697,6 +699,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0257-binary-tree-paths](https://github.com/Simran-Keshri03/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Simran-Keshri03/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/Simran-Keshri03/LeetCode/tree/master/0543-diameter-of-binary-tree) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0637-average-of-levels-in-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/1202-smallest-string-with-swaps) |
 ## Game Theory
 |  |
@@ -714,6 +717,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0199-binary-tree-right-side-view](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Simran-Keshri03/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Simran-Keshri03/LeetCode/tree/master/0404-sum-of-left-leaves) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0637-average-of-levels-in-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/1202-smallest-string-with-swaps) |
 ## Radix Sort
 |  |
