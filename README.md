@@ -81,6 +81,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0347-top-k-frequent-elements](https://github.com/Simran-Keshri03/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Simran-Keshri03/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Simran-Keshri03/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
+| [0399-evaluate-division](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0399-evaluate-division) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Simran-Keshri03/LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Simran-Keshri03/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -517,6 +518,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0387-first-unique-character-in-a-string](https://github.com/Simran-Keshri03/LeetCode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/Simran-Keshri03/LeetCode/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/Simran-Keshri03/LeetCode/tree/master/0392-is-subsequence) |
+| [0399-evaluate-division](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0399-evaluate-division) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Simran-Keshri03/LeetCode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0409-longest-palindrome](https://github.com/Simran-Keshri03/LeetCode/tree/master/0409-longest-palindrome) |
 | [0415-add-strings](https://github.com/Simran-Keshri03/LeetCode/tree/master/0415-add-strings) |
@@ -688,6 +690,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0128-longest-consecutive-sequence](https://github.com/Simran-Keshri03/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0200-number-of-islands) |
+| [0399-evaluate-division](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0399-evaluate-division) |
 | [1202-smallest-string-with-swaps](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/1202-smallest-string-with-swaps) |
 ## Enumeration
 |  |
@@ -718,6 +721,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0226-invert-binary-tree](https://github.com/Simran-Keshri03/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Simran-Keshri03/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Simran-Keshri03/LeetCode/tree/master/0257-binary-tree-paths) |
+| [0399-evaluate-division](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0399-evaluate-division) |
 | [0404-sum-of-left-leaves](https://github.com/Simran-Keshri03/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Simran-Keshri03/LeetCode/tree/master/0543-diameter-of-binary-tree) |
@@ -742,6 +746,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0199-binary-tree-right-side-view](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/Simran-Keshri03/LeetCode/tree/master/0226-invert-binary-tree) |
+| [0399-evaluate-division](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0399-evaluate-division) |
 | [0404-sum-of-left-leaves](https://github.com/Simran-Keshri03/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0637-average-of-levels-in-binary-tree) |
@@ -767,6 +772,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0133-clone-graph) |
+| [0399-evaluate-division](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0399-evaluate-division) |
 | [0997-find-the-town-judge](https://github.com/Simran-Keshri03/LeetCode/tree/master/0997-find-the-town-judge) |
 ## Bracket Sequences
 |  |
@@ -823,4 +829,16 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0173-binary-search-tree-iterator) |
+## Shortest Path
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0399-evaluate-division) |
+## Bellman–Ford Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0399-evaluate-division) |
+## Floyd–Warshall Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0399-evaluate-division) |
 <!---LeetCode Topics End-->
