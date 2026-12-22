@@ -7,6 +7,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Simran-Keshri03/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0033-search-in-rotated-sorted-array](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Simran-Keshri03/LeetCode/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/Simran-Keshri03/LeetCode/tree/master/0074-search-a-2d-matrix) |
@@ -38,6 +39,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0015-3sum](https://github.com/Simran-Keshri03/LeetCode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Simran-Keshri03/LeetCode/tree/master/0016-3sum-closest) |
 | [0031-next-permutation](https://github.com/Simran-Keshri03/LeetCode/tree/master/0031-next-permutation) |
+| [0033-search-in-rotated-sorted-array](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0035-search-insert-position) |
 | [0036-valid-sudoku](https://github.com/Simran-Keshri03/LeetCode/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/Simran-Keshri03/LeetCode/tree/master/0037-sudoku-solver) |
