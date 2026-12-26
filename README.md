@@ -80,6 +80,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0200-number-of-islands](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/Simran-Keshri03/LeetCode/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/Simran-Keshri03/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
+| [0212-word-search-ii](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0212-word-search-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Simran-Keshri03/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Simran-Keshri03/LeetCode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Simran-Keshri03/LeetCode/tree/master/0219-contains-duplicate-ii) |
@@ -283,6 +284,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0074-search-a-2d-matrix](https://github.com/Simran-Keshri03/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0130-surrounded-regions](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0200-number-of-islands) |
+| [0212-word-search-ii](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0212-word-search-ii) |
 | [0289-game-of-life](https://github.com/Simran-Keshri03/LeetCode/tree/master/0289-game-of-life) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Simran-Keshri03/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0661-image-smoother](https://github.com/Simran-Keshri03/LeetCode/tree/master/0661-image-smoother) |
@@ -530,6 +532,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0151-reverse-words-in-a-string](https://github.com/Simran-Keshri03/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0208-implement-trie-prefix-tree](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0212-word-search-ii](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0212-word-search-ii) |
 | [0224-basic-calculator](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/Simran-Keshri03/LeetCode/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Simran-Keshri03/LeetCode/tree/master/0257-binary-tree-paths) |
@@ -685,6 +688,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0014-longest-common-prefix](https://github.com/Simran-Keshri03/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0212-word-search-ii](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0212-word-search-ii) |
 | [0692-top-k-frequent-words](https://github.com/Simran-Keshri03/LeetCode/tree/master/0692-top-k-frequent-words) |
 ## Backtracking
 |  |
@@ -694,6 +698,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0037-sudoku-solver](https://github.com/Simran-Keshri03/LeetCode/tree/master/0037-sudoku-solver) |
 | [0046-permutations](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0046-permutations) |
 | [0077-combinations](https://github.com/Simran-Keshri03/LeetCode/tree/master/0077-combinations) |
+| [0212-word-search-ii](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0212-word-search-ii) |
 | [0257-binary-tree-paths](https://github.com/Simran-Keshri03/LeetCode/tree/master/0257-binary-tree-paths) |
 ## String Matching
 |  |
