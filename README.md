@@ -112,6 +112,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0867-transpose-matrix](https://github.com/Simran-Keshri03/LeetCode/tree/master/0867-transpose-matrix) |
 | [0875-koko-eating-bananas](https://github.com/Simran-Keshri03/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/Simran-Keshri03/LeetCode/tree/master/0877-stone-game) |
+| [0909-snakes-and-ladders](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0909-snakes-and-ladders) |
 | [0912-sort-an-array](https://github.com/Simran-Keshri03/LeetCode/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/Simran-Keshri03/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [0997-find-the-town-judge](https://github.com/Simran-Keshri03/LeetCode/tree/master/0997-find-the-town-judge) |
@@ -286,6 +287,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Simran-Keshri03/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0661-image-smoother](https://github.com/Simran-Keshri03/LeetCode/tree/master/0661-image-smoother) |
 | [0867-transpose-matrix](https://github.com/Simran-Keshri03/LeetCode/tree/master/0867-transpose-matrix) |
+| [0909-snakes-and-ladders](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0909-snakes-and-ladders) |
 | [1260-shift-2d-grid](https://github.com/Simran-Keshri03/LeetCode/tree/master/1260-shift-2d-grid) |
 ## Simulation
 |  |
@@ -764,6 +766,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0404-sum-of-left-leaves](https://github.com/Simran-Keshri03/LeetCode/tree/master/0404-sum-of-left-leaves) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0909-snakes-and-ladders](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0909-snakes-and-ladders) |
 | [1202-smallest-string-with-swaps](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/1202-smallest-string-with-swaps) |
 ## Radix Sort
 |  |
