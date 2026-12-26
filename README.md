@@ -463,6 +463,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0155-min-stack](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0155-min-stack) |
 | [0173-binary-search-tree-iterator](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0173-binary-search-tree-iterator) |
 | [0208-implement-trie-prefix-tree](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0208-implement-trie-prefix-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0232-implement-queue-using-stacks](https://github.com/Simran-Keshri03/LeetCode/tree/master/0232-implement-queue-using-stacks) |
 | [0295-find-median-from-data-stream](https://github.com/Simran-Keshri03/LeetCode/tree/master/0295-find-median-from-data-stream) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Simran-Keshri03/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
@@ -528,6 +529,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0127-word-ladder](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0127-word-ladder) |
 | [0151-reverse-words-in-a-string](https://github.com/Simran-Keshri03/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0208-implement-trie-prefix-tree](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0208-implement-trie-prefix-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0224-basic-calculator](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0224-basic-calculator) |
 | [0242-valid-anagram](https://github.com/Simran-Keshri03/LeetCode/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Simran-Keshri03/LeetCode/tree/master/0257-binary-tree-paths) |
@@ -682,6 +684,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Simran-Keshri03/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0208-implement-trie-prefix-tree) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0692-top-k-frequent-words](https://github.com/Simran-Keshri03/LeetCode/tree/master/0692-top-k-frequent-words) |
 ## Backtracking
 |  |
@@ -741,6 +744,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0199-binary-tree-right-side-view](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0200-number-of-islands) |
 | [0210-course-schedule-ii](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0210-course-schedule-ii) |
+| [0211-design-add-and-search-words-data-structure](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0226-invert-binary-tree](https://github.com/Simran-Keshri03/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Simran-Keshri03/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Simran-Keshri03/LeetCode/tree/master/0257-binary-tree-paths) |
