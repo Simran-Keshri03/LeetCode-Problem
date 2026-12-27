@@ -699,6 +699,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0037-sudoku-solver](https://github.com/Simran-Keshri03/LeetCode/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0046-permutations) |
+| [0052-n-queens-ii](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0052-n-queens-ii) |
 | [0077-combinations](https://github.com/Simran-Keshri03/LeetCode/tree/master/0077-combinations) |
 | [0212-word-search-ii](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0212-word-search-ii) |
 | [0257-binary-tree-paths](https://github.com/Simran-Keshri03/LeetCode/tree/master/0257-binary-tree-paths) |
@@ -889,4 +890,8 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | ------- |
 | [0127-word-ladder](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0127-word-ladder) |
 | [0433-minimum-genetic-mutation](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0433-minimum-genetic-mutation) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
