@@ -95,6 +95,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Simran-Keshri03/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Simran-Keshri03/LeetCode/tree/master/0380-insert-delete-getrandom-o1) |
 | [0399-evaluate-division](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0399-evaluate-division) |
+| [0427-construct-quad-tree](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0427-construct-quad-tree) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Simran-Keshri03/LeetCode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Simran-Keshri03/LeetCode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -254,6 +255,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0191-number-of-1-bits](https://github.com/Simran-Keshri03/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Simran-Keshri03/LeetCode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Simran-Keshri03/LeetCode/tree/master/0347-top-k-frequent-elements) |
+| [0427-construct-quad-tree](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0427-construct-quad-tree) |
 | [0912-sort-an-array](https://github.com/Simran-Keshri03/LeetCode/tree/master/0912-sort-an-array) |
 ## Sliding Window
 |  |
@@ -288,6 +290,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0212-word-search-ii](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0212-word-search-ii) |
 | [0289-game-of-life](https://github.com/Simran-Keshri03/LeetCode/tree/master/0289-game-of-life) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Simran-Keshri03/LeetCode/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0427-construct-quad-tree](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0427-construct-quad-tree) |
 | [0661-image-smoother](https://github.com/Simran-Keshri03/LeetCode/tree/master/0661-image-smoother) |
 | [0867-transpose-matrix](https://github.com/Simran-Keshri03/LeetCode/tree/master/0867-transpose-matrix) |
 | [0909-snakes-and-ladders](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0909-snakes-and-ladders) |
@@ -608,6 +611,7 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Simran-Keshri03/LeetCode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Simran-Keshri03/LeetCode/tree/master/0257-binary-tree-paths) |
 | [0404-sum-of-left-leaves](https://github.com/Simran-Keshri03/LeetCode/tree/master/0404-sum-of-left-leaves) |
+| [0427-construct-quad-tree](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0427-construct-quad-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/Simran-Keshri03/LeetCode/tree/master/0450-delete-node-in-a-bst) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Simran-Keshri03/LeetCode/tree/master/0543-diameter-of-binary-tree) |
