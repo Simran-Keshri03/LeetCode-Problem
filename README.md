@@ -898,4 +898,8 @@ My LeetCode problem-solving journey featuring Java solutions for DSA and intervi
 |  |
 | ------- |
 | [0052-n-queens-ii](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0052-n-queens-ii) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Simran-Keshri03/LeetCode-Problem/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
