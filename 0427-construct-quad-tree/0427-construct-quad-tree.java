@@ -39,47 +39,40 @@ class Node {
 */
 
 
+
 class Solution {
 
     public Node construct(int[][] grid) {
-        int n = grid.length;
-        int[][] prefix = new int[n + 1][n + 1];
+        return solve(grid, 0, 0, grid.length);
+    }
 
-        // Build 2D Prefix Sum
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < n; j++) {
-                prefix[i + 1][j + 1] =
-                    grid[i][j]
-                    + prefix[i][j + 1]
-                    + prefix[i + 1][j]
-                    - prefix[i][j];
+    private Node solve(int[][] grid, int r, int c, int n) {
+
+        int val = grid[r][c];
+        boolean same = true;
+
+        // Check whether current region is uniform
+        for (int i = r; i < r + n && same; i++) {
+            for (int j = c; j < c + n; j++) {
+                if (grid[i][j] != val) {
+                    same = false;
+                    break;
+                }
             }
         }
 
-        return build(grid, prefix, 0, 0, n);
-    }
-
-    private Node build(int[][] grid, int[][] prefix,
-                       int r, int c, int size) {
-
-        int sum = prefix[r + size][c + size]
-                - prefix[r][c + size]
-                - prefix[r + size][c]
-                + prefix[r][c];
-
-        // If all cells are 0 or all cells are 1
-        if (sum == 0 || sum == size * size) {
-            return new Node(sum == 1 * size * size,
-                            true, null, null, null, null);
+        // Leaf node
+        if (same) {
+            return new Node(val == 1, true,
+                            null, null, null, null);
         }
 
-        int half = size / 2;
+        int half = n / 2;
 
-        Node topLeft = build(grid, prefix, r, c, half);
-        Node topRight = build(grid, prefix, r, c + half, half);
-        Node bottomLeft = build(grid, prefix, r + half, c, half);
-        Node bottomRight = build(grid, prefix,
-                                 r + half, c + half, half);
+        Node topLeft = solve(grid, r, c, half);
+        Node topRight = solve(grid, r, c + half, half);
+        Node bottomLeft = solve(grid, r + half, c, half);
+        Node bottomRight = solve(grid, r + half, c + half, half);
 
         return new Node(false, false,
                         topLeft, topRight,
